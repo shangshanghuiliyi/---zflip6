@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="crimson_velvet_bg">#120608</color>
+    <color name="crimson_primary">#C4252C</color>
+    <color name="gilded_gold">#E6C27A</color>
+    <color name="antique_gold">#B88A44</color>
+    <color name="ivory_text">#FAF3E8</color>
+    <color name="lunar_muted_text">#B89E96</color>
+    <color name="badge_rest_bg">#332E9E6E</color>
+    <color name="badge_rest_text">#8CECC0</color>
+    <color name="badge_work_bg">#38D94848</color>
+    <color name="badge_work_text">#FFB3B3</color>
+</resources>

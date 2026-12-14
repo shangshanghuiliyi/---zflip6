@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">绯金双历</string>
+    <string name="widget_wide_label">绯金双历 · 4×2 宽幅日程</string>
+    <string name="widget_compact_label">绯金双历 · 2×2 紧凑卡片</string>
+    <string name="widget_wide_description">左侧展示今日公历、农历、节气与休/班标记，右侧展示最近 3 条日程鎏金倒计时</string>
+    <string name="widget_compact_description">适合桌面角落与 Z Flip 6 外屏小组件承载工具，展示今日双历与最近日程倒计时</string>
+    <string name="reminder_channel_name">重要日程提醒</string>
+    <string name="reminder_channel_description">提前推送重要公历与农历日程的高优先级提醒通知</string>
+</resources>
